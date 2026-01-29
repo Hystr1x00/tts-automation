@@ -1,0 +1,9 @@
+.env
+node_modules/
+wa-session/
+tts_input.txt
+voice.mp3
+voice.ogg
+voice.wav
+__pycache__/
+*.pyc
